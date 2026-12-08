@@ -76,3 +76,9 @@ Coverage indicates how much of the applicable scan completed. Treat a provisiona
 - `lib/report.ts`, `lib/report-ai.ts`, `lib/pdf-converter.ts`: report formats.
 
 For a guided local setup and first scan, see [QUICKSTART.md](QUICKSTART.md).
+
+## Copyright & Usage
+
+Copyright © 2026 Sneha Nahak. All rights reserved.
+
+This repository is shared publicly for viewing and demonstration purposes only. No permission is granted to copy, modify, distribute, or reuse any part of this code without explicit written consent.
